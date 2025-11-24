@@ -1,0 +1,15 @@
+__pycache__
+# IDE and editor files
+.vscode/
+
+# Build and output directories
+data/
+build/
+evaluation_output*/
+
+# Python virtual environment and package info
+myenv/
+quake.egg-info/
+
+# Workload examples
+workload_example*/
